@@ -1,8 +1,8 @@
 # CYBRKIT
 
-*An iOS toolkit for the people who think in payloads.*
+*A security utility belt for your iPhone.*
 
-A dark themed iPhone app for the everyday stuff I keep doing on my laptop and wishing I had on my phone. Encode. Decode. Hash. Generate. Copy. Move on.
+A dark themed iPhone app for the everyday encoding, hashing, and password work I keep doing on my laptop and wishing I had on my phone. Encode. Decode. Hash. Generate. Copy. Move on.
 
 Built in a few hours with Expo and React Native because my MacBook is not always within reach.
 
@@ -10,14 +10,16 @@ Built in a few hours with Expo and React Native because my MacBook is not always
 
 * **Base64** encoder and decoder
 * **Hash generator** producing MD5, SHA1, SHA256, and SHA512 from a single input
-* **URL encoder and decoder** for payload crafting
+* **URL encoder and decoder**
 * **Password generator** with adjustable length and a symbols toggle
 * One tap copy on every output
-* Dark hacker UI with monospace output
+* Dark UI with monospace output
 
 ## Why I built it
 
-Half my CTF days look like this: SSH into a box, grab a base64 string, decode it on my laptop, copy a hash, paste it into hashcat, repeat. When I am stuck in a meeting or on the metro, none of that works. CYBRKIT puts the basics on my iPhone.
+A lot of my work as a security engineer comes down to small encoding and hashing tasks. Decoding a base64 string in a log line. Verifying a file hash. Generating a strong password for a service account. Encoding a URL parameter. None of that is hard, but doing it on a phone usually means random websites I do not fully trust.
+
+CYBRKIT puts the basics in one app, fully offline, on the device I always have on me.
 
 ## Demo
 
